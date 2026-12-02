@@ -1,4 +1,4 @@
-# My second Repositorygit status!
+# My second Repository!
 
 - wereable-health-sensors.txt: File with notes and explanation of wereable health sensors
 
