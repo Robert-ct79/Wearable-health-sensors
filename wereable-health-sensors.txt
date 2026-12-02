@@ -1,3 +1,5 @@
 # Wereable health sensors:
 
 Whereable health sensors are a way to track and help peaople without needing to be strictly on a Hospital or any site to cure get better. They are so effective and easy to use
+
+Some examples of this sensors are: accelerometer, Gyroscope, Magnetometer.
